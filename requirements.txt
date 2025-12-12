@@ -1,0 +1,13 @@
+python-multipart
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+pydantic-core==2.18.2
+pillow==10.2.0
+easyocr==1.7.1
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+PyMuPDF==1.24.7
+groq==0.5.0
+python-dotenv==1.0.1
+requests==2.32.3
